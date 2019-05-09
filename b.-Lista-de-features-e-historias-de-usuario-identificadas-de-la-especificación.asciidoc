@@ -1,0 +1,7 @@
+1. Yo como jugador quiero poder realizar movimiento a mi gusto de las torres que eliminan los gladiadores.
+
+2. Yo como jugador quiero que cada oleada enemiga que siga sea mejor que la anterior para otorgarle dificultad al juego.
+
+3. Yo como jugador quiero que se vean las características de cada gladiador al hacer clic sobre él.
+
+4. Yo como jugador quiero que se pueda adelantar el número de oleadas para hacer el juego más rápido.
