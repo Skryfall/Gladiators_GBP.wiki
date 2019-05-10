@@ -1,1 +1,7 @@
-Alg
+Algoritmo de Backtracking:
+Este algoritmo lo que hace es con una matriz booleana (solo de 1 y 0), logra calcular la rota más corta desde un punto de entrada a uno de salida, este algoritmo trabaja así: primero se avanza hacia una dirección ya sea arriba, abajo, derecha o izquierda, en caso de no poder avanzar hacia una dirección y se verifica que la única opción restante es devolverse, el algoritmo lo hace, al devolverse se verifica que se puede avanzar hacia otra dirección que no sea la misma que hacia la que recién avanzó, si no hay camino, entonces se devuelve, así hasta que encuentre un camino y vaya avanzando hasta que llegue al final, si no hay camino es porque el programa hizo todas las comprobaciones posibles y no encontró un camino posible.
+
+Algoritmo de A*:
+
+
+Algoritmo Genetico:
