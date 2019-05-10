@@ -1,1 +1,3 @@
-Probl
+Cuando se intentó conectar C++ al Liberty Server en Java, no fue tan fácil encontrar una librería sencilla que nos permitiera hacer gets y posts entre ellas, pero al final encontramos CPR que es una librería que se especializa en eso y es fácil de usar.
+
+Con respecto a un problema del algoritmo de Backtracking, cuando lo incorporabamos con la progra, servía pero era muy ineficiente ya que cuando llegaba al final del camino y encontraba la ruta, por alguna razón lo borraba y decidía buscar más caminos que eran más largos, pero al final se solucionó con una mejora en la lógica y organizar bien los casos.
