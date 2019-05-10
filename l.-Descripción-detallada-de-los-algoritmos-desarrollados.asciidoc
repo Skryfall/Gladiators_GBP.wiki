@@ -4,4 +4,4 @@ Este algoritmo lo que hace es con una matriz booleana (solo de 1 y 0), logra cal
 Algoritmo de A*:
 
 
-Algoritmo Genetico:
+Algoritmo Genético: Se buscó simular una población, tanto de gladiadores como de torres, que conforme pase el tiempo, se vayan fortaleciendo poco a poco al mejorar sus atributos. En un inicio, la población es generada con valores aleatorios, lo que genera una población con características diversas, que luego se fortalecerá. Esto se logra gracias a los cruces genéticos que se realizan entre algunos individuos seleccionados en cada selección. Para lograrlo, se buscan los mejores, se obtiene un hijo a partir de ellos y este reemplazará al individuo más débil de la población. Además, para evitar que sea un proceso monótono, se agregó la posibilidad de que algunos individuos sufran de mutaciones, de esta manera obtendrán atributos únicos, sin que sus padres se los tengan que heredar. Además el algoritmo cuenta con la capacidad de saltarse generaciones para así agregarle dinamismo a la selección genética, ya que es un proceso lento. 
