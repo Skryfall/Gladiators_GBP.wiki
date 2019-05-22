@@ -1,1 +1,1 @@
-[]!(https://github.com/Skryfall/Gladiators_GBP/blob/master/images/Diagrama%20de%20clases.png)
+https://github.com/Skryfall/Gladiators_GBP/blob/master/images/Diagrama%20de%20clases.png
