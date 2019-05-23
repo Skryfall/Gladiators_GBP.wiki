@@ -17,3 +17,6 @@ Jesús Sandoval Morales - 2018203706
 I Semestre
 
 2019
+
+Link al HTML del Server: https://raw.githack.com/Skryfall/Gladiators_GBP/master/Server HTML/index.html
+Link al HTML del Cliente: https://raw.githack.com/Skryfall/Gladiators_GBP/master/Client HTML/index.html
