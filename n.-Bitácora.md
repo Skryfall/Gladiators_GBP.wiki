@@ -1,5 +1,5 @@
 # Bitacora
-## **4/4/19**
+## 4/4/19
 Se empezo la busqueda de informacion
 Se hizo la primera reunion
 ## **7/4/19**
