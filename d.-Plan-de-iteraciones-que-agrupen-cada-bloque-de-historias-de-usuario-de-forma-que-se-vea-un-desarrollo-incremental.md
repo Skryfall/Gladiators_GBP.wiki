@@ -1,0 +1,1 @@
+![](https://github.com/Skryfall/Gladiators_GBP/blob/master/images/Plan%20de%20iteraciones.jpeg)
