@@ -19,4 +19,5 @@ I Semestre
 2019
 
 Link al HTML del Server: https://raw.githack.com/Skryfall/Gladiators_GBP/master/Server_HTML/index.html
+
 Link al HTML del Cliente: https://raw.githack.com/Skryfall/Gladiators_GBP/master/Client_HTML/index.html
