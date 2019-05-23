@@ -1,0 +1,1 @@
+![](https://github.com/Skryfall/Gladiators_GBP/blob/master/images/Tareas%20por%20miembro.PNG)
