@@ -22,3 +22,5 @@ Se terminan los extras visuales y jugables
 ## **19/4/19**
 Se terminan las pruebas finales
 Se hacen los ultimos retoques
+## **22/4/19**
+Se defiende la progra segun lo acordado en clases
